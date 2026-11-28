@@ -24,7 +24,7 @@ DeepSeek Harness（DSH）桌面端插件，用来在两台 Mac 之间同步桌�
 包名是 `@miint-sunny/dsh-plugin-sync`，目前尚未发布到 npm。
 
 1. 到 [GitHub Releases](https://github.com/Miint-Sunny/dsh-plugin-sync/releases) 下载 `.tgz` 安装包，保存到本机。
-2. 在 DSH 的「插件」页点「添加」，填写 `.tgz` 文件的绝对路径，例如 `/path/to/miint-sunny-dsh-plugin-sync-0.4.0.tgz`，然后安装。示例路径需要换成实际路径。
+2. 在 DSH 的「插件」页点「添加」，填写 `.tgz` 文件的绝对路径，例如 `/path/to/miint-sunny-dsh-plugin-sync-0.4.1.tgz`，然后安装。示例路径需要换成实际路径。
 3. 安装完成后重启 App，在插件页确认本插件的组件行已挂载并运行。
 
 npm 发布后，可在同一个输入框填写完整包名 `@miint-sunny/dsh-plugin-sync` 安装。
@@ -32,7 +32,7 @@ npm 发布后，可在同一个输入框填写完整包名 `@miint-sunny/dsh-plu
 也可以完全退出 App 后，使用 App 自带的 CLI 安装本地包：
 
 ```sh
-"/Applications/DeepSeek Harness.app/Contents/Resources/runtime/cli/bin/dsh" plugin --profile desktop add /path/to/miint-sunny-dsh-plugin-sync-0.4.0.tgz
+"/Applications/DeepSeek Harness.app/Contents/Resources/runtime/cli/bin/dsh" plugin --profile desktop add /path/to/miint-sunny-dsh-plugin-sync-0.4.1.tgz
 ```
 
 本插件固定管理同一 `DSH_HOME` 下的 `desktop` profile，不支持将命令中的名称替换成其他 profile 作为同步目标。首次使用命令行安装前，先打开 DSH 桌面端一次，让 App 初始化 `desktop`，再完全退出；命令行不会代替 App 创建它。安装后重新打开 App。

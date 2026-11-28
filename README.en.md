@@ -24,7 +24,7 @@ It does not sync sessions, sign-in state, `.credentials.yaml`, plugin configurat
 The package is `@miint-sunny/dsh-plugin-sync`. It has not been published to npm yet.
 
 1. Download the `.tgz` package from [GitHub Releases](https://github.com/Miint-Sunny/dsh-plugin-sync/releases) and save it locally.
-2. On DSH's Plugins page, choose Add and enter the absolute path to the `.tgz`, such as `/path/to/miint-sunny-dsh-plugin-sync-0.4.0.tgz`, then install. Replace the example with the actual path.
+2. On DSH's Plugins page, choose Add and enter the absolute path to the `.tgz`, such as `/path/to/miint-sunny-dsh-plugin-sync-0.4.1.tgz`, then install. Replace the example with the actual path.
 3. Restart the App after installation and confirm that this plugin's component rows are mounted and running on the Plugins page.
 
 After the npm release, enter the full package name `@miint-sunny/dsh-plugin-sync` in the same field to install it.
@@ -32,7 +32,7 @@ After the npm release, enter the full package name `@miint-sunny/dsh-plugin-sync
 Alternatively, fully quit the App and use its bundled CLI to install the local package:
 
 ```sh
-"/Applications/DeepSeek Harness.app/Contents/Resources/runtime/cli/bin/dsh" plugin --profile desktop add /path/to/miint-sunny-dsh-plugin-sync-0.4.0.tgz
+"/Applications/DeepSeek Harness.app/Contents/Resources/runtime/cli/bin/dsh" plugin --profile desktop add /path/to/miint-sunny-dsh-plugin-sync-0.4.1.tgz
 ```
 
 This plugin manages the `desktop` profile under the same `DSH_HOME`; another profile name cannot be substituted as a sync target. Before the first command-line installation, open DSH Desktop once so the App initializes `desktop`, then fully quit it. The CLI does not create this managed profile in place of the App. Reopen the App after installation.
